@@ -153,38 +153,11 @@
         </activity>
 
         <activity
-            android:name=".files.LauncherActivity"
-            android:label="@string/launcher_label"
-            android:icon="@drawable/launcher_icon"
-            android:taskAffinity=""
-            android:theme="@android:style/Theme.NoDisplay">
-        </activity>
-
-        <activity
             android:name=".inspector.InspectorActivity"
             android:label="@string/menu_inspect"
             android:icon="@drawable/launcher_icon"
             android:theme="@style/DocumentsTheme">
         </activity>
-
-        <!--  Preserve original launcher activity from Nougat. -->
-        <activity-alias
-            android:name=".LauncherActivity"
-            android:targetActivity=".files.LauncherActivity"
-            android:label="@string/launcher_label"
-            android:exported="true"
-            android:resizeableActivity="true"
-            android:taskAffinity=""
-            android:icon="@drawable/launcher_icon">
-            <property
-                android:name="android.window.PROPERTY_SUPPORTS_MULTI_INSTANCE_SYSTEM_UI"
-                android:value="true"/>
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-                <category android:name="android.intent.category.APP_FILES" />
-            </intent-filter>
-        </activity-alias>
 
         <activity
             android:name=".files.FilesActivity"
